@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APBD-Cw4-s30587", "APBD-Cw4-s30587\APBD-Cw4-s30587.csproj", "{B806BFAB-B7B1-429E-9AFA-3668A521F29B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B2DD2BBA-6E8F-4231-9C8C-A806F72F16CC}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B806BFAB-B7B1-429E-9AFA-3668A521F29B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B806BFAB-B7B1-429E-9AFA-3668A521F29B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B806BFAB-B7B1-429E-9AFA-3668A521F29B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B806BFAB-B7B1-429E-9AFA-3668A521F29B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
